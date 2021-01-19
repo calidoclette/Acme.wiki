@@ -1,4 +1,4 @@
-Welcome to the Acme wiki!
+Welcome to the Acme Wiki!
 
 # surfreport/{beachId}
 
